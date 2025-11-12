@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Algorithms", "Algorithms\Algorithms.csproj", "{B8C13FC9-3A41-4D69-9652-7A1B67C3F451}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Algorithms.Tests", "Algorithms.Tests\Algorithms.Tests.csproj", "{C78076E8-F628-4CC2-9925-BEDAD285F639}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Algorithms.Benchmarks", "Algorithms.Benchmarks\Algorithms.Benchmarks.csproj", "{A71B951E-9553-493A-9621-277BC1581295}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B8C13FC9-3A41-4D69-9652-7A1B67C3F451}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B8C13FC9-3A41-4D69-9652-7A1B67C3F451}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B8C13FC9-3A41-4D69-9652-7A1B67C3F451}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B8C13FC9-3A41-4D69-9652-7A1B67C3F451}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C78076E8-F628-4CC2-9925-BEDAD285F639}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C78076E8-F628-4CC2-9925-BEDAD285F639}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C78076E8-F628-4CC2-9925-BEDAD285F639}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C78076E8-F628-4CC2-9925-BEDAD285F639}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A71B951E-9553-493A-9621-277BC1581295}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A71B951E-9553-493A-9621-277BC1581295}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A71B951E-9553-493A-9621-277BC1581295}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A71B951E-9553-493A-9621-277BC1581295}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,9 @@
+# Ignore build outputs
+bin/
+obj/
+
+# Optional: ignore user-specific files
+.vs/
+*.user
+*.suo
+*.cache
