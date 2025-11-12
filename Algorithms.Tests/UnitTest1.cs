@@ -4,7 +4,7 @@ using алгоритмы;
 namespace Algorithms.Tests
 {
     [TestFixture]
-    public class SearchTests
+    public class SearchTests//Проверка
     {
         [SetUp]
         public void Setup()
